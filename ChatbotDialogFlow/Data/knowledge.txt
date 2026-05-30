@@ -1,0 +1,236 @@
+good morning=Good morning! ☀️
+good afternoon=Good afternoon! 😊
+good evening=Good evening! 🌇
+good night=Good night! 🌙
+
+my name=i am shrutam
+
+your name=I am your chatbot assistant 🤖
+who are you=I am a chatbot built using .NET and Dialogflow
+who created you=I was created by a developer using .NET
+
+.net=.NET is a Microsoft framework for building applications
+asp.net=ASP.NET is used for web apps and APIs
+c#=C# is a modern programming language by Microsoft
+visual studio=Visual Studio is an IDE for development
+dotnet core=.NET Core is cross-platform framework
+dotnet 8=.NET 8 is latest version with high performance
+
+api=API allows communication between systems
+rest api=REST API uses HTTP methods for communication
+web api=Web API is used to build HTTP services
+json=JSON is a data format for APIs
+xml=XML is a markup language for storing data
+
+html=HTML structures web pages
+css=CSS styles web pages
+javascript=JavaScript adds interactivity
+react=React is a frontend JavaScript library
+angular=Angular is a frontend framework
+vue=Vue is a progressive frontend framework
+
+database=A database stores data
+sql=SQL is used to query databases
+mysql=MySQL is a relational database
+postgresql=PostgreSQL is advanced database
+mongodb=MongoDB is NoSQL database
+
+primary key=Primary key uniquely identifies record
+foreign key=Foreign key links tables
+join=Join combines tables
+index=Index improves query performance
+
+oop=OOP is object oriented programming
+class=A class is blueprint of object
+object=Object is instance of class
+inheritance=Inheritance allows reuse
+polymorphism=Polymorphism allows multiple forms
+encapsulation=Encapsulation hides data
+abstraction=Abstraction shows essential details
+
+exception=Exception is runtime error
+try catch=Try catch handles exceptions
+finally=Finally always executes
+
+async=Async allows non-blocking code
+await=Await waits for async result
+task=Task represents async operation
+
+mvc=MVC is Model View Controller
+model=Model handles data
+view=View handles UI
+controller=Controller handles logic
+
+dependency injection=DI provides dependencies
+singleton=Singleton lifetime is one instance
+scoped=Scoped per request
+transient=New instance every time
+
+middleware=Middleware handles request pipeline
+routing=Routing maps URL to action
+endpoint=Endpoint is API route
+
+authentication=Authentication verifies user
+authorization=Authorization checks permission
+jwt=JWT is token based auth
+
+http=HTTP is protocol for web
+https=HTTPS is secure HTTP
+get=GET retrieves data
+post=POST sends data
+put=PUT updates data
+delete=DELETE removes data
+
+status code=Status code shows response status
+200=200 means success
+404=404 means not found
+500=500 means server error
+
+dialogflow=Dialogflow is Google NLP tool
+intent=Intent represents user goal
+entity=Entity extracts data
+training phrase=Training phrase trains intent
+fulfillment=Fulfillment handles backend
+
+cloud=Cloud provides remote services
+aws=AWS is cloud provider
+azure=Azure is Microsoft cloud
+gcp=Google Cloud Platform
+
+docker=Docker is container platform
+kubernetes=Kubernetes manages containers
+
+git=Git is version control
+github=GitHub hosts repositories
+commit=Commit saves changes
+branch=Branch creates version
+merge=Merge combines code
+
+debugging=Debugging finds errors
+logging=Logging records events
+testing=Testing verifies code
+
+unit test=Unit test tests small parts
+integration test=Integration test tests modules
+
+performance=Performance is speed of app
+optimization=Optimization improves efficiency
+
+security=Security protects system
+encryption=Encryption secures data
+hashing=Hashing converts data
+
+frontend=Frontend is UI
+backend=Backend is logic
+full stack=Full stack handles both
+
+responsive=Responsive adjusts layout
+bootstrap=Bootstrap is CSS framework
+tailwind=Tailwind is utility CSS
+
+seo=SEO improves ranking
+meta tag=Meta tag provides info
+
+browser=Browser displays web
+chrome=Chrome is browser
+edge=Edge is browser
+
+server=Server handles requests
+client=Client sends request
+
+api integration=API integration connects services
+third party=Third party is external service
+
+payment gateway=Payment gateway handles payments
+stripe=Stripe is payment service
+paypal=PayPal is payment service
+
+session=Session stores user data
+cookie=Cookie stores small data
+
+cache=Cache improves speed
+redis=Redis is cache database
+
+thread=Thread executes code
+multithreading=Multiple threads run
+
+queue=Queue manages tasks
+background job=Runs tasks in background
+
+email=Email sends messages
+smtp=SMTP sends email
+
+file upload=Upload file to server
+download=Download file
+
+image=Image is media file
+video=Video is media
+
+json parse=Convert JSON to object
+serialize=Convert object to JSON
+
+api key=API key authenticates API
+token=Token verifies user
+
+pagination=Pagination splits data
+filter=Filter selects data
+sort=Sort orders data
+
+search=Search finds data
+autocomplete=Autocomplete suggests text
+
+error handling=Handle runtime errors
+validation=Validation checks input
+
+form=Form collects data
+input=Input field
+button=Button triggers action
+
+click=Click event
+submit=Submit form
+
+dom=DOM represents HTML
+event=Event triggers action
+
+local storage=Stores data in browser
+session storage=Temporary storage
+
+url=URL is web address
+domain=Domain is website name
+
+hosting=Hosting runs website
+deployment=Deployment publishes app
+
+devops=DevOps manages deployment
+ci cd=CI CD automates build
+
+microservices=Microservices split services
+monolith=Monolith is single app
+
+architecture=Architecture is system design
+design pattern=Pattern solves problems
+
+singleton pattern=Single instance pattern
+factory pattern=Creates objects
+
+api testing=Testing APIs
+postman=Postman tests APIs
+
+network=Network connects systems
+ip address=IP identifies device
+dns=DNS resolves domain
+
+firewall=Firewall protects network
+vpn=VPN secures connection
+
+cloud storage=Stores data online
+backup=Backup saves data
+
+analytics=Analytics tracks usage
+report=Report shows data
+
+dashboard=Dashboard shows summary
+ui ux=UI UX improves experience
+
+feedback=Feedback improves system
+support=Support helps users
